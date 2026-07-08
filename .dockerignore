@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.db
+.git
+.gitignore
+.venv
+venv/
+*.egg-info
+.DS_Store
+README.md

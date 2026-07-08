@@ -1,0 +1,20 @@
+version: "3.8"
+
+services:
+  gym-management:
+    build: .
+    image: gym-management:latest
+    container_name: gym-management
+    ports:
+      - "5000:5000"
+    environment:
+      - SECRET_KEY=change-this-secret-key
+      - ADMIN_USERNAME=admin
+      - ADMIN_PASSWORD=admin123
+      - DATABASE_URL=sqlite:////app/data/gym.db
+    volumes:
+      - gym_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  gym_data:
